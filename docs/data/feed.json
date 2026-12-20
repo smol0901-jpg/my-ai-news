@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-12-20-nvidia-cascade-3",
+    "date": "2026-12-20",
+    "title": "NVIDIA выпустила Nemotron-Labs Cascade-3 — open MoE модель для агентного кодинга",
+    "text": "# NVIDIA выпустила Nemotron-Labs Cascade-3 — open MoE модель для агентного кодинга\n\nNVIDIA открыла веса Nemotron-Labs Cascade-3: 30-миллиардная Mixture-of-Experts модель с активацией всего ~3B параметров на токен, заточенная под агентные задачи кодинга, терминала, фронтенда и кибербезопасности. Контекст до 1 млн токенов, лицензия OpenMDW.\n\n## Что произошло\n18 декабря 2026 года NVIDIA Nemotron-Labs опубликовала Cascade-3 на Hugging Face. Модель построена на базе Nemotron-3-Nano-30B-A3B и дообучена с помощью Cascade RL и multi-domain on-policy distillation на почти миллионе сред и задач для агентного кодинга.\n\nАрхитектура: 52 слоя (23 Mamba, 23 MoE, 6 attention), 128 routed экспертов с выбором 6 на токен + 1 shared. Доступна под лицензией OpenMDW 1.1, которая разрешает свободное использование.\n\n## Почему это важно\nСильные open-weights модели для агентов позволяют компаниям запускать автономных помощников по разработке и автоматизации локально или на своих серверах, без зависимости от дорогих облачных API. Особенно актуально для производственных и сервисных компаний, где данные не должны уходить наружу.\n\nCascade-3 показывает конкурентные результаты на SWE Verified, Terminal Bench и CyberGym, приближаясь или обгоняя сопоставимые open-модели вроде Qwen4.\n\n## Ключевые моменты\n- 30B total / ~3B active parameters (MoE)\n- Контекст 1 048 576 токенов\n- Обучение на ~1 млн агентных сред (SWE, terminal, frontend, cyber, 3D)\n- Лицензия OpenMDW 1.1\n- Сильные результаты на агентных бенчмарках кодинга\n\n—\nАлександр · asv_prod\nВК: https://vk.com/smolyAninovchef\nДзен: https://dzen.ru/asv_prod\nTelegram: https://t.me/asv_prod\n",
+    "image": "images/2026-12-20-nvidia-cascade-3.jpg"
+  },
+  {
     "id": "2026-12-20-muse-glimmer-1-5",
     "date": "2026-12-20",
     "title": "Meta выпустила Muse Glimmer 1.5 — 30B open-weights модель для локальных агентов",
